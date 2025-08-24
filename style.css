@@ -1,0 +1,174 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Alice", serif;
+  background-color: #F0E8C2; /* fundo neutro */
+  color: #291B1A;
+  line-height: 1.6;
+}
+
+ion-icon {
+  vertical-align: middle; /* alinha verticalmente ao meio do texto */
+  margin-left: 4px;       /* pequeno espaçamento à direita ou esquerda */
+  font-size: 1.2em;       /* aumenta o tamanho se necessário */
+}
+
+ion-icon[name="logo-apple"] {
+  color: #FF0000; /* vermelho */
+}
+
+ion-icon[name="book"] {
+  color: #573A37; /* marrom escuro */
+}
+/* Container principal */
+#page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #fff7e6;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 40px;
+  line-height: 18px;
+}
+
+header .cabecalho {
+  font-size: 16px;
+  color: #573A37;
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+header .subtitulo {
+  font-size: 16px;
+  color: #573A37;
+}
+
+/* Banner */
+#banner {
+  text-align: left;
+  margin-bottom: 32px;
+}
+
+#banner img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.frase-banner {
+  margin-top: 12px;
+  font-size: 16px;
+  color: #573A37;
+}
+
+/* Seções */
+section {
+  margin-bottom: 32px;
+}
+
+section h2 {
+  font-size: 32px;
+  color: #291B1A;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Lista de destinos */
+#lista-destino {
+  list-style: none;
+  padding: 0;
+}
+
+#lista-destino li {
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+#lista-destino img {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 16px;
+  margin: 0 auto 12px;  /* centraliza horizontalmente e dá espaço abaixo */
+  max-width: 400px;     /* opcional, controla o tamanho */
+}
+
+#lista-destino h3 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+#lista-destino p {
+  font-size: 16px;
+  color: #573A37;
+  margin-bottom: 8px;
+}
+
+.ideal, .ideal-para {
+  font-style: italic;       
+  color: #FF4500;           
+}
+
+
+.divider {
+  height: 2px;
+  background-color: #573A37;
+  margin: 32px 0;
+  border-radius: 1px;
+}
+
+/* Responsividade */
+@media screen and (max-width: 768px) {
+  #page {
+    padding: 16px;
+  }
+
+  header h1 {
+    font-size: 36px;
+  }
+
+  section h2 {
+    font-size: 32px;
+  }
+
+  #lista-destino img {
+    max-width: 100%;
+  }
+
+  .final-pagina {
+  text-align: center;
+  font-size: 16px;
+  margin-top: 48px;
+  color: #573A37;
+  line-height: 1.6;
+}
+
+footer {
+  text-align: right;
+  padding: 24px 0;         /* espaço acima e abaixo */
+  background-color: #291B1A; /* cor de fundo do rodapé */
+  color: #fff;              /* cor do texto */
+  font-size: 16px;
+  margin-top: 48px;         /* separação do conteúdo principal */
+  
+}
+}
